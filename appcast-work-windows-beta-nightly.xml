@@ -3,12 +3,12 @@
   <channel>
     <title>Work</title>
     <item>
-      <title>work-v0.0.2-beta-nightly.615</title>
-      <pubDate>Wed, 02 Dec 2026 05:28:19 +0000</pubDate>
-      <sparkle:version>0.0.2+615</sparkle:version>
-      <sparkle:shortVersionString>0.0.2-beta-nightly.615</sparkle:shortVersionString>
-      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/work-v0.0.2-beta-nightly.615</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.615/recn-work-desktop-setup-0.0.2-beta-nightly.615.exe" length="21694282" type="application/octet-stream" sparkle:edSignature="PMMdM9NSUQtiSEp8fqJcw1Wo2qaKB3LzhT36SnnwRwzmEEZJTVTyCunuhQnPTLlkYvfKc/t6Un6iSowCiRGQBQ==" />
+      <title>work-v0.0.2-beta-nightly.616</title>
+      <pubDate>Wed, 02 Dec 2026 05:50:34 +0000</pubDate>
+      <sparkle:version>0.0.2+616</sparkle:version>
+      <sparkle:shortVersionString>0.0.2-beta-nightly.616</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/work-v0.0.2-beta-nightly.616</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.616/recn-work-desktop-setup-0.0.2-beta-nightly.616.exe" length="21694223" type="application/octet-stream" sparkle:edSignature="cEVPZqjmIwn8Tg9pXuT4qKFVCEIQXnWLzFRJV4Wsm/4P56PEl05lUZAt45SGTtLMmLpakN7r7vTal26kzc4zDw==" />
     </item>
   </channel>
 </rss>
