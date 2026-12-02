@@ -1,8 +1,8 @@
 cask "recn-drive" do
-  version "0.0.1-beta-nightly.625"
-  sha256 "7e92f7c281856b1b207f3b9dcd77f119e8ea94268c60939ef84c4e88da0d005d"
+  version "0.0.1-beta-nightly.626"
+  sha256 "dcff612d1f5bb918eb20e009859efc926dfc8c29d78ae22a1a50ed4d3446d8df"
 
-  url "https://github.com/recn-in/recn-releases/releases/download/drive-v0.0.1-beta-nightly.625/RECN-Drive-0.0.1-beta-nightly.625.dmg"
+  url "https://github.com/recn-in/recn-releases/releases/download/drive-v0.0.1-beta-nightly.626/RECN-Drive-0.0.1-beta-nightly.626.dmg"
   name "Drive"
   desc "Recorder, notes and sessions synced across your devices"
   homepage "https://recn.app/"
