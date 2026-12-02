@@ -3,12 +3,12 @@
   <channel>
     <title>Drive</title>
     <item>
-      <title>drive-v0.0.1-beta-nightly.628</title>
-      <pubDate>Wed, 02 Dec 2026 13:48:38 +0000</pubDate>
-      <sparkle:version>0.0.1+628</sparkle:version>
-      <sparkle:shortVersionString>0.0.1-beta-nightly.628</sparkle:shortVersionString>
-      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/drive-v0.0.1-beta-nightly.628</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/drive-v0.0.1-beta-nightly.628/recn-drive-desktop-setup-0.0.1-beta-nightly.628.exe" length="32487724" type="application/octet-stream" sparkle:edSignature="XbBZiV9nhNSCF5XxgIPeDXuohn03s+KsQaXEKJ5BLhnCWGjGt0Iy8t6Eg4PTKkTaXx9/5pugXIeabxELR9sDBw==" />
+      <title>drive-v0.0.1-beta-nightly.631</title>
+      <pubDate>Wed, 02 Dec 2026 16:05:39 +0000</pubDate>
+      <sparkle:version>0.0.1+631</sparkle:version>
+      <sparkle:shortVersionString>0.0.1-beta-nightly.631</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/drive-v0.0.1-beta-nightly.631</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/drive-v0.0.1-beta-nightly.631/recn-drive-desktop-setup-0.0.1-beta-nightly.631.exe" length="32487790" type="application/octet-stream" sparkle:edSignature="SQu20OMPBTvzS+VlThC8zZzHwU8yrs1Dbtp0IU52GyQp8f3q9EsBtwn7wAFeruQ9m55+SXTH7TYVG2fGl9D/CQ==" />
     </item>
   </channel>
 </rss>
