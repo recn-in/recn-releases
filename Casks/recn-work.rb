@@ -1,8 +1,8 @@
 cask "recn-work" do
-  version "0.0.2-beta-nightly.640"
-  sha256 "9dd9d608ffe8ec36ce69cbe7cc43ae4a713b55d9c1a7d898fccd9a45a37d1a4d"
+  version "0.0.2-beta-nightly.641"
+  sha256 "6a94bfb9785feabffeee6313ed8e7c4bb65c4ebb169e1c4ba0e0ec1671b1fac3"
 
-  url "https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.640/RECN-Work-0.0.2-beta-nightly.640.dmg"
+  url "https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.641/RECN-Work-0.0.2-beta-nightly.641.dmg"
   name "Work"
   desc "Notes and drawings synced across your devices"
   homepage "https://recn.app/"
