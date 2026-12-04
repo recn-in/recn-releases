@@ -1,8 +1,8 @@
 cask "recn-rec" do
-  version "0.0.4-beta-nightly.651"
-  sha256 "f9731f7f1b4b246d62a9e3408d6de017c6969f7fa1be623470865fcdb1303854"
+  version "0.0.4-beta-nightly.652"
+  sha256 "46c38dab8a5f79d991fc2474bd765d75fe9e46c84def2a54e95985bd47169a5f"
 
-  url "https://github.com/recn-in/recn-releases/releases/download/v0.0.4-beta-nightly.651/RECN-Rec-0.0.4-beta-nightly.651.dmg"
+  url "https://github.com/recn-in/recn-releases/releases/download/v0.0.4-beta-nightly.652/RECN-Rec-0.0.4-beta-nightly.652.dmg"
   name "Rec"
   desc "Recorder, notes and sessions synced across your devices"
   homepage "https://recn.app/"
