@@ -3,13 +3,13 @@
   <channel>
     <title>Margin</title>
     <item>
-      <title>work-v0.0.2-beta-nightly.659</title>
-      <pubDate>Fri, 04 Dec 2026 11:27:53 +0000</pubDate>
-      <sparkle:version>659</sparkle:version>
-      <sparkle:shortVersionString>0.0.2-beta-nightly.659</sparkle:shortVersionString>
+      <title>work-v0.0.2-beta-nightly.661</title>
+      <pubDate>Fri, 04 Dec 2026 14:01:02 +0000</pubDate>
+      <sparkle:version>661</sparkle:version>
+      <sparkle:shortVersionString>0.0.2-beta-nightly.661</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/work-v0.0.2-beta-nightly.659</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.659/RECN-Work-0.0.2-beta-nightly.659.dmg" length="52154058" type="application/octet-stream" sparkle:edSignature="XPZ59kL8AEohwb5ZvkijN2uwOp2TLmzHiATeZWOCv73PtYIx2GmSjzHhlw0rJ1GKfFx0ZF16VoMzIvsqZtWbDA==" />
+      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/work-v0.0.2-beta-nightly.661</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.661/RECN-Work-0.0.2-beta-nightly.661.dmg" length="52165729" type="application/octet-stream" sparkle:edSignature="CysNT+tCkRavzpLDOk06Try0Pj1UQ/ZKuD5+1c2bUnD5NWQzxn5uZuRKRrZcFHZyz0JoCwFL8PwxOJNehOFMAg==" />
     </item>
   </channel>
 </rss>

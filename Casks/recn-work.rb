@@ -1,8 +1,8 @@
 cask "recn-work" do
-  version "0.0.2-beta-nightly.659"
-  sha256 "2027ad5369f3719706dcafb1ea07de4106376d6e52e59cd11d7735c83171e3cf"
+  version "0.0.2-beta-nightly.661"
+  sha256 "a918956104733257b92ef3ba5284a8dc83b0284e546add8bb44c670b62c7e623"
 
-  url "https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.659/RECN-Work-0.0.2-beta-nightly.659.dmg"
+  url "https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.661/RECN-Work-0.0.2-beta-nightly.661.dmg"
   name "Margin"
   desc "Notes and drawings synced across your devices"
   homepage "https://recn.app/"
