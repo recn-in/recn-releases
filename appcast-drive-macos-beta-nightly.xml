@@ -3,13 +3,13 @@
   <channel>
     <title>Drive</title>
     <item>
-      <title>drive-v0.0.1-beta-nightly.662</title>
-      <pubDate>Sat, 05 Dec 2026 00:00:09 +0000</pubDate>
-      <sparkle:version>662</sparkle:version>
-      <sparkle:shortVersionString>0.0.1-beta-nightly.662</sparkle:shortVersionString>
+      <title>drive-v0.0.1-beta-nightly.664</title>
+      <pubDate>Sat, 05 Dec 2026 00:52:24 +0000</pubDate>
+      <sparkle:version>664</sparkle:version>
+      <sparkle:shortVersionString>0.0.1-beta-nightly.664</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/drive-v0.0.1-beta-nightly.662</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/drive-v0.0.1-beta-nightly.662/RECN-Drive-0.0.1-beta-nightly.662.dmg" length="58952898" type="application/octet-stream" sparkle:edSignature="/fVdCf460BZ1D0vIWZs/5kBrGcJukfAsInM7tNZ8m98OaUNf+RnXghTIncSn0GqezCSlVYh3DGjcYkiuOSpJCg==" />
+      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/drive-v0.0.1-beta-nightly.664</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/drive-v0.0.1-beta-nightly.664/RECN-Drive-0.0.1-beta-nightly.664.dmg" length="58949990" type="application/octet-stream" sparkle:edSignature="10YLry+ZNyP/BCN6cXkScy4Y02RQgtCMZjb/h2LJLvRKtpW1xUG3EOWC4ZNv/s/7ePkQFzMC8F70j71DryG1CA==" />
     </item>
   </channel>
 </rss>
