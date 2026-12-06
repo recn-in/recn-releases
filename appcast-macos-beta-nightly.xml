@@ -3,13 +3,13 @@
   <channel>
     <title>Rec</title>
     <item>
-      <title>v0.0.4-beta-nightly.668</title>
-      <pubDate>Sun, 06 Dec 2026 05:32:09 +0000</pubDate>
-      <sparkle:version>668</sparkle:version>
-      <sparkle:shortVersionString>0.0.4-beta-nightly.668</sparkle:shortVersionString>
+      <title>v0.0.4-beta-nightly.669</title>
+      <pubDate>Sun, 06 Dec 2026 05:56:45 +0000</pubDate>
+      <sparkle:version>669</sparkle:version>
+      <sparkle:shortVersionString>0.0.4-beta-nightly.669</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/v0.0.4-beta-nightly.668</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/v0.0.4-beta-nightly.668/RECN-Rec-0.0.4-beta-nightly.668.dmg" length="91818760" type="application/octet-stream" sparkle:edSignature="SRTYiif8dXINTVud0DTv0ZnDie6mLZ7WkjD+CaaF8WSqNyW222X8L6PZXzrM+QDWm8A/EWQ178tTyX2tLIFtDg==" />
+      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/v0.0.4-beta-nightly.669</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/v0.0.4-beta-nightly.669/RECN-Rec-0.0.4-beta-nightly.669.dmg" length="91834236" type="application/octet-stream" sparkle:edSignature="kin03IV0wjjQ7+jr0OyxlSDvzKg7CbaQsxaZSOxX2vxvBW9puXrQ6PRRg0hjfIa9Fk2F2LAkb1wb1PPMhNUzBw==" />
     </item>
   </channel>
 </rss>
