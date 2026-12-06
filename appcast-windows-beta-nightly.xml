@@ -3,12 +3,12 @@
   <channel>
     <title>Rec</title>
     <item>
-      <title>v0.0.4-beta-nightly.664</title>
-      <pubDate>Sat, 05 Dec 2026 00:53:35 +0000</pubDate>
-      <sparkle:version>0.0.4+664</sparkle:version>
-      <sparkle:shortVersionString>0.0.4-beta-nightly.664</sparkle:shortVersionString>
-      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/v0.0.4-beta-nightly.664</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/v0.0.4-beta-nightly.664/recn-rec-desktop-setup-0.0.4-beta-nightly.664.exe" length="40634648" type="application/octet-stream" sparkle:edSignature="ebY95D+R1zKRbpwWsIgapOADYYbWrXrGEpXuyO505HIBotgHpgmyi1NYIVs+swRDcXgTR9wczxn5JWy8KrlPCg==" />
+      <title>v0.0.4-beta-nightly.665</title>
+      <pubDate>Sun, 06 Dec 2026 04:17:02 +0000</pubDate>
+      <sparkle:version>0.0.4+665</sparkle:version>
+      <sparkle:shortVersionString>0.0.4-beta-nightly.665</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/v0.0.4-beta-nightly.665</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/v0.0.4-beta-nightly.665/recn-rec-desktop-setup-0.0.4-beta-nightly.665.exe" length="40648543" type="application/octet-stream" sparkle:edSignature="64LM4QlnApegj1WJNeKiGkcl/PEoRrGZEtvykgBURevHIMSAYXpqqLca5pJit1eOra3gq87yIYMz7ia8wCEyBQ==" />
     </item>
   </channel>
 </rss>
