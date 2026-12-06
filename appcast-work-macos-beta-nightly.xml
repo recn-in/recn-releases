@@ -3,13 +3,13 @@
   <channel>
     <title>Margin</title>
     <item>
-      <title>work-v0.0.2-beta-nightly.676</title>
-      <pubDate>Sun, 06 Dec 2026 07:21:40 +0000</pubDate>
-      <sparkle:version>676</sparkle:version>
-      <sparkle:shortVersionString>0.0.2-beta-nightly.676</sparkle:shortVersionString>
+      <title>work-v0.0.2-beta-nightly.677</title>
+      <pubDate>Sun, 06 Dec 2026 07:32:22 +0000</pubDate>
+      <sparkle:version>677</sparkle:version>
+      <sparkle:shortVersionString>0.0.2-beta-nightly.677</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/work-v0.0.2-beta-nightly.676</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.676/RECN-Work-0.0.2-beta-nightly.676.dmg" length="53957469" type="application/octet-stream" sparkle:edSignature="RR9vZePSAT40m1PwRUdRW7urLXjxvP6lsYxCyYaNMmqpxsmdGV5jPYV2wQ0VlzD0YZVhi3IocuY9Tk5TINPUDg==" />
+      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/work-v0.0.2-beta-nightly.677</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.677/RECN-Work-0.0.2-beta-nightly.677.dmg" length="53968388" type="application/octet-stream" sparkle:edSignature="B0Sp7M/TtIBsFPombTFLNMbBbunod+z1/TUHKNUdXQh7fjNFMzjJprCstULkYa14BcAw7SjDA2wk+WXyDv2iBg==" />
     </item>
   </channel>
 </rss>
