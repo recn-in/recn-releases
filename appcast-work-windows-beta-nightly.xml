@@ -3,12 +3,12 @@
   <channel>
     <title>Margin</title>
     <item>
-      <title>work-v0.0.2-beta-nightly.692</title>
-      <pubDate>Sun, 06 Dec 2026 13:44:41 +0000</pubDate>
-      <sparkle:version>0.0.2+692</sparkle:version>
-      <sparkle:shortVersionString>0.0.2-beta-nightly.692</sparkle:shortVersionString>
-      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/work-v0.0.2-beta-nightly.692</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.692/recn-work-desktop-setup-0.0.2-beta-nightly.692.exe" length="22833807" type="application/octet-stream" sparkle:edSignature="iE8SaWSVB5Z3KMRJ3e2ajzZ6YN2vul1bOuGMSk3pbch+6XaPAE2YMbwz9RPiZoNlsUxFE1d1E5n/2j+1pMuaCg==" />
+      <title>work-v0.0.2-beta-nightly.1022</title>
+      <pubDate>Thu, 10 Dec 2026 15:57:21 +0000</pubDate>
+      <sparkle:version>0.0.2+1022</sparkle:version>
+      <sparkle:shortVersionString>0.0.2-beta-nightly.1022</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://github.com/recn-in/recn-releases/releases/tag/work-v0.0.2-beta-nightly.1022</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/recn-in/recn-releases/releases/download/work-v0.0.2-beta-nightly.1022/recn-work-desktop-setup-0.0.2-beta-nightly.1022.exe" length="22952989" type="application/octet-stream" sparkle:edSignature="n6UH8upuEaoDj4Im4LYfQdTVjOkojMzJVUaV2BWIM3AzjvejW1Q9AODrI64GGlYejraQvBvR6n5mVCmsT3/TCQ==" />
     </item>
   </channel>
 </rss>
